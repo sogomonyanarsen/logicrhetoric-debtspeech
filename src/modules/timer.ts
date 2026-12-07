@@ -65,7 +65,7 @@ export function initTimer(): void {
     if (!running) {
       statusEl.textContent = t > 0 ? 'Paused · T to resume' : 'Press T to start';
     } else if (phase === 'over') {
-      statusEl.textContent = 'Time — wrap up';
+      statusEl.textContent = 'Time is up';
     } else if (activeIndex < expected) {
       root.dataset.pace = 'behind';
       statusEl.textContent = `Behind · aim for §${String(expected).padStart(2, '0')}`;

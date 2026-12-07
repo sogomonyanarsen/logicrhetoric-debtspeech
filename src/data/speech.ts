@@ -13,7 +13,6 @@ export type SectionId =
   | 'realistic'
   | 'ratio'
   | 'close'
-  | 'logic'
   | 'sources';
 
 export interface Section {
@@ -91,13 +90,6 @@ export const sections: readonly Section[] = [
     seconds: 35,
     notes:
       'A lot of responsibility is thrown on the government. But a lot of responsibility is also thrown on the people. Let us not throw on our children a burden they never signed for. Let us not hand them a budget with interest payments greater than all other payments. Let us hand them a Country with less debt and more property. Either Armenia will manage its debt, or its debt will manage Armenia.',
-  },
-  {
-    id: 'logic',
-    label: 'Argument map',
-    seconds: 0,
-    notes:
-      'Appendix for the instructor: the argument’s logical structure.',
   },
   {
     id: 'sources',

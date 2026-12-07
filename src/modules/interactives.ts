@@ -44,8 +44,8 @@ export function initInterestCalc(): void {
       result.append('Same cost as at the 2021 rate.');
       return;
     }
-    strong.textContent = diff > 0 ? `+${formatUsd(diff)} every year` : `${formatUsd(diff)} a year`;
-    result.append(strong, diff > 0 ? ' for the same money, compared with 2021.' : ' compared with the 2021 rate.');
+    strong.textContent = `${diff > 0 ? '+' : ''}${formatUsd(diff)} a year`;
+    result.append(strong, diff > 0 ? ' more than at the 2021 rate.' : ' less than at the 2021 rate.');
   };
 
   input.addEventListener('input', update);
@@ -190,11 +190,13 @@ export function initPlan(): void {
     summary.replaceChildren();
     const strong = document.createElement('strong');
     strong.textContent = `${formatUsd(annual, 0)} a year`;
+    const gap = Math.abs(goalYear - target);
+    const gapText = `${gap} year${gap === 1 ? '' : 's'}`;
     let tail: string;
-    if (goalYear === target) tail = `halves the debt by ${goalYear} — right on target.`;
-    else if (goalYear < target) tail = `halves the debt by ${goalYear}, ${target - goalYear} year${target - goalYear === 1 ? '' : 's'} early.`;
-    else tail = `halves it only by ${goalYear}, ${goalYear - target} year${goalYear - target === 1 ? '' : 's'} late.`;
-    summary.append(strong, ` (≈ ${share} of $10B revenue) ${tail}`);
+    if (goalYear === target) tail = `cuts the debt in half by ${goalYear}, the target year.`;
+    else if (goalYear < target) tail = `cuts the debt in half by ${goalYear}, ${gapText} early.`;
+    else tail = `cuts the debt in half in ${goalYear}, ${gapText} late.`;
+    summary.append('Repaying ', strong, ` (≈ ${share} of $10B revenue) ${tail}`);
   };
 
   input.addEventListener('input', update);

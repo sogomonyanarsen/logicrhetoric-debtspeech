@@ -1470,101 +1470,10 @@
 }
 
 /* =========================================================
-   APPENDIX — argument map, references
+   APPENDIX — references
    ========================================================= */
 .appendix {
   justify-content: flex-start;
-}
-
-.argmap {
-  display: grid;
-  gap: 16px;
-}
-
-.argmap .mono {
-  display: block;
-  margin-bottom: 6px;
-  color: var(--muted);
-}
-
-.argmap__claim {
-  padding: 18px 20px;
-  background: var(--ink);
-  color: var(--bg);
-}
-
-.argmap__claim .mono {
-  color: var(--c-apricot);
-}
-
-.argmap__claim p {
-  font-size: clamp(1.4rem, 2.6vw, 2.4rem);
-  font-weight: 500;
-  line-height: 1.05;
-  letter-spacing: -0.035em;
-}
-
-.argmap__premises {
-  position: relative;
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(min(100%, 190px), 1fr));
-  gap: 10px;
-}
-
-.argmap__premises li {
-  position: relative;
-  padding: 14px;
-  border: 1.5px solid var(--ink);
-  background: var(--paper);
-  font-size: 0.95rem;
-  line-height: 1.35;
-}
-
-.argmap__premises li::before {
-  content: '↑';
-  position: absolute;
-  top: -14px;
-  left: 50%;
-  transform: translateX(-50%);
-  padding: 0 4px;
-  background: var(--bg);
-  color: var(--c-red);
-  font-size: 0.9rem;
-  line-height: 1;
-}
-
-.argmap__counter {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  border: 1.5px dashed var(--ink);
-}
-
-.argmap__counter > div {
-  padding: 14px;
-}
-
-.argmap__counter > div + div {
-  border-left: 1.5px dashed var(--ink);
-  background: color-mix(in srgb, var(--c-leaf) 12%, transparent);
-}
-
-.argmap__notes {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr));
-  gap: 10px 24px;
-  font-size: 0.95rem;
-  color: var(--ink-2);
-}
-
-@media (max-width: 640px) {
-  .argmap__counter {
-    grid-template-columns: 1fr;
-  }
-
-  .argmap__counter > div + div {
-    border-left: 0;
-    border-top: 1.5px dashed var(--ink);
-  }
 }
 
 .refs {

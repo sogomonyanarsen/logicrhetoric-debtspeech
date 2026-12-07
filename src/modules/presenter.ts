@@ -44,8 +44,7 @@ export function initTheme(): void {
 
   const apply = (theme: 'light' | 'dark'): void => {
     root.dataset.theme = theme;
-    btn?.setAttribute('aria-pressed', String(theme === 'dark'));
-    btn?.setAttribute('aria-label', `Switch to ${theme === 'dark' ? 'light' : 'dark'} theme`);
+    if (btn) btn.textContent = theme === 'dark' ? 'Light mode' : 'Dark mode';
   };
 
   apply(root.dataset.theme === 'dark' ? 'dark' : 'light');
