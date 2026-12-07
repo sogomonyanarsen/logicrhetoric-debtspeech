@@ -182,7 +182,7 @@
   left: 50%;
   top: 53%;
   z-index: 1;
-  width: min(84vw, 1060px, 118svh);
+  width: min(84vw, 1060px, 104svh);
   aspect-ratio: 1000 / 640;
   transform: translate(-50%, -50%);
   pointer-events: none;
