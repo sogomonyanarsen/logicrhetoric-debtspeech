@@ -109,8 +109,8 @@ export function initTimer(): void {
 
   toggleBtn.addEventListener('click', toggle);
   resetBtn.addEventListener('click', reset);
-  registerShortcut(['t'], toggle);
-  registerShortcut(['T'], reset);
+  // Shift+T resets; some keyboards/layouts report it as 't' with shiftKey.
+  registerShortcut(['t', 'T'], (event) => (event.shiftKey ? reset() : toggle()));
 
   onSectionChange(({ id }) => {
     const idx = sections.findIndex((s) => s.id === id);
