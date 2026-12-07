@@ -5,8 +5,8 @@ import { initHero } from './modules/hero';
 import { initFx, initInterestCalc, initPlan } from './modules/interactives';
 import { runIntro } from './modules/intro';
 import { initNavigation } from './modules/navigation';
-import { initFullscreen, initKeysCard, initLens, initNotes, initTheme } from './modules/presenter';
-import { initAppeals, initDeviceCards, initDeviceIndex, initReferences } from './modules/rhetoric';
+import { initFullscreen, initKeysCard, initNotes, initTheme } from './modules/presenter';
+import { initReferences } from './modules/references';
 import { initShortcuts } from './modules/shortcuts';
 import { initTimer } from './modules/timer';
 import { initCounters, initMarquee, initReveal, initWaffles } from './modules/visuals';
@@ -22,9 +22,6 @@ function safely(name: string, init: () => void): void {
 
 function boot(): void {
   // Content first: everything that adds DOM must run before observers start.
-  safely('devices', initDeviceCards);
-  safely('device index', initDeviceIndex);
-  safely('appeals', initAppeals);
   safely('references', initReferences);
   safely('waffles', initWaffles);
 
@@ -32,7 +29,6 @@ function boot(): void {
   safely('timer', initTimer);
   safely('navigation', () => void initNavigation());
   safely('notes', initNotes);
-  safely('lens', initLens);
   safely('theme', initTheme);
   safely('fullscreen', initFullscreen);
   safely('keys', initKeysCard);

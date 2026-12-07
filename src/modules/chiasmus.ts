@@ -1,5 +1,5 @@
 /**
- * Antimetabole animation: the key words of the second line start where their
+ * Closing-line animation: the key words of the second line start where their
  * twins sit in the first line and cross over into place (A·B → B·A).
  */
 import { $, $$, onFirstView, prefersReducedMotion } from '../lib/dom';

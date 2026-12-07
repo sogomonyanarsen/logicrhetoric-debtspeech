@@ -1,4 +1,4 @@
-/* Reusable components: window cards, chips, ranges, rhetoric lens, device cards, stat tiles, bars. */
+/* Reusable components: window cards, chips, ranges, section heads, stat tiles, bars. */
 
 /* ---------- Window card ---------- */
 .win {
@@ -155,44 +155,6 @@
   outline-offset: 2px;
 }
 
-/* ---------- Rhetoric lens ---------- */
-.rh {
-  color: inherit;
-  background: linear-gradient(transparent 64%, var(--hl) 64%);
-  -webkit-box-decoration-break: clone;
-  box-decoration-break: clone;
-  transition: background-size 0.4s var(--ease);
-}
-
-.rh::after {
-  content: attr(data-rh);
-  display: inline-block;
-  margin-left: 0.35em;
-  padding: 4px 7px 3px;
-  border-radius: 999px;
-  background: var(--ink);
-  color: var(--bg);
-  font: 400 max(10px, 0.6875rem) / 1 var(--f-mono);
-  letter-spacing: 0.03em;
-  text-transform: uppercase;
-  vertical-align: 0.35em;
-  white-space: nowrap;
-  font-style: normal;
-}
-
-.display .rh,
-.statement .rh {
-  background-image: linear-gradient(transparent 78%, var(--hl) 78%, var(--hl) 94%, transparent 94%);
-}
-
-.lens-off .rh {
-  background: none;
-}
-
-.lens-off .rh::after {
-  display: none;
-}
-
 /* ---------- Section head ---------- */
 .sec__head {
   display: grid;
@@ -220,104 +182,6 @@
 
 .sec__time {
   color: var(--muted);
-}
-
-/* ---------- Device cards ---------- */
-.devices {
-  display: grid;
-  gap: 12px;
-}
-
-.devices--row {
-  grid-template-columns: repeat(auto-fill, minmax(min(100%, 260px), 1fr));
-}
-
-.dev {
-  border: 1.5px solid var(--ink);
-  background: var(--paper);
-  border-radius: 2px;
-}
-
-.dev__bar {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  gap: 8px;
-  padding: 5px 6px 5px 8px;
-  background: var(--ink);
-  color: var(--bg);
-}
-
-.dev__name {
-  display: flex;
-  align-items: center;
-  gap: 6px;
-  font-size: 0.6875rem;
-}
-
-.dev__name .ico {
-  width: 12px;
-  height: 12px;
-  color: var(--c-apricot);
-  vertical-align: 0;
-}
-
-.dev__toggle {
-  width: 20px;
-  height: 20px;
-  padding: 0;
-  border: 0;
-  background: none;
-  color: inherit;
-  font-size: 1rem;
-  line-height: 1;
-}
-
-.dev__body {
-  display: grid;
-  gap: 6px;
-  padding: 10px 12px 12px;
-}
-
-.dev[data-collapsed='true'] .dev__body {
-  display: none;
-}
-
-.dev__quote {
-  font-family: var(--f-serif);
-  font-style: italic;
-  font-size: 1.15rem;
-  line-height: 1.15;
-}
-
-.dev__effect {
-  font-size: 0.875rem;
-  color: var(--ink-2);
-}
-
-.appeal-tag {
-  display: inline-block;
-  padding: 2px 6px;
-  border-radius: 999px;
-  font-size: 0.625rem;
-  color: #fff;
-  background: var(--appeal-color, var(--ink-2));
-}
-
-[data-appeal='logos'] {
-  --appeal-color: var(--c-blue);
-}
-
-[data-appeal='pathos'] {
-  --appeal-color: var(--c-red);
-}
-
-[data-appeal='ethos'] {
-  --appeal-color: var(--c-leaf-deep);
-}
-
-[data-appeal='kairos'] {
-  --appeal-color: var(--c-apricot-deep);
 }
 
 /* ---------- Stat card & tiles ---------- */

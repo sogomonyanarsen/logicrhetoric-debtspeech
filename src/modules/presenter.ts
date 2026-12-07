@@ -1,4 +1,4 @@
-/** Presenter tools: speaker notes, rhetoric lens, theme, fullscreen and the shortcut card. */
+/** Presenter tools: speaker notes, theme, fullscreen and the shortcut card. */
 import { sections } from '../data/speech';
 import { $, $$, store } from '../lib/dom';
 import { onSectionChange } from '../lib/events';
@@ -34,24 +34,6 @@ export function initNotes(): void {
     currentId = id;
     if (!panel.hidden) fill();
   });
-}
-
-const LENS_KEY = 'htd-lens';
-
-export function initLens(): void {
-  const root = document.documentElement;
-  const toggles = $$<HTMLButtonElement>('[data-lens-toggle]');
-
-  const apply = (on: boolean): void => {
-    root.classList.toggle('lens-off', !on);
-    toggles.forEach((btn) => btn.setAttribute('aria-pressed', String(on)));
-    store.set(LENS_KEY, on ? 'on' : 'off');
-  };
-
-  const isOn = (): boolean => !root.classList.contains('lens-off');
-  apply(store.get(LENS_KEY) !== 'off');
-  toggles.forEach((btn) => btn.addEventListener('click', () => apply(!isOn())));
-  registerShortcut(['r'], () => apply(!isOn()));
 }
 
 const THEME_KEY = 'htd-theme';

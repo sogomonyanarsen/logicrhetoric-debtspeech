@@ -55,7 +55,7 @@
   grid-template-rows: auto 1fr auto;
   column-gap: var(--gutter);
   row-gap: 1.5rem;
-  padding-top: calc(var(--hud-h) + 2rem);
+  padding-top: calc(var(--hud-h) + 1rem);
   padding-bottom: calc(var(--gutter) + 52px);
   overflow: hidden;
 }
@@ -68,13 +68,6 @@
   font-size: clamp(3rem, 7vw, 8rem);
 }
 
-/* The device tag sits above the title instead of wrapping after it. */
-.hero__title .rh::after {
-  position: absolute;
-  left: 0;
-  top: -26px;
-  margin: 0;
-}
 
 .hero__card {
   position: relative;
@@ -796,9 +789,9 @@
 }
 
 /* =========================================================
-   04 · CURRENCY — analogy, fx slider, donut
+   04 · CURRENCY — comparison, fx slider, donut
    ========================================================= */
-.analogy {
+.compare {
   display: grid;
   grid-template-columns: 1fr auto 1fr;
   align-items: stretch;
@@ -808,7 +801,7 @@
   background: var(--paper);
 }
 
-.analogy__side {
+.compare__side {
   display: grid;
   gap: 4px;
   padding: 16px 18px;
@@ -817,20 +810,20 @@
   letter-spacing: -0.01em;
 }
 
-.analogy__side b {
+.compare__side b {
   font-weight: 600;
 }
 
-.analogy__side:last-child b {
+.compare__side:last-child b {
   color: var(--c-red);
 }
 
-.analogy__kicker {
+.compare__kicker {
   margin-bottom: 4px;
   color: var(--muted);
 }
 
-.analogy__eq {
+.compare__eq {
   display: grid;
   place-items: center;
   padding: 0 16px;
@@ -842,11 +835,11 @@
 }
 
 @media (max-width: 640px) {
-  .analogy {
+  .compare {
     grid-template-columns: 1fr;
   }
 
-  .analogy__eq {
+  .compare__eq {
     padding: 2px;
     border-inline: 0;
     border-block: 1.5px solid var(--ink);
@@ -1398,7 +1391,7 @@
 }
 
 /* =========================================================
-   08 · CLOSE — duo, anaphora, chiasmus
+   08 · CLOSE — duo, calls to action, closing line
    ========================================================= */
 .close {
   gap: clamp(2.5rem, 7vh, 5rem);
@@ -1413,13 +1406,13 @@
   letter-spacing: -0.04em;
 }
 
-.anaphora {
+.calls {
   display: grid;
   gap: clamp(1rem, 3vh, 2rem);
   max-width: 1180px;
 }
 
-.anaphora li {
+.calls li {
   position: relative;
   padding-top: 14px;
   border-top: 1.5px solid var(--ink);
@@ -1429,7 +1422,7 @@
   letter-spacing: -0.04em;
 }
 
-.anaphora b {
+.calls b {
   color: var(--c-red);
   font-weight: 600;
 }
@@ -1477,7 +1470,7 @@
 }
 
 /* =========================================================
-   APPENDIX — logic map, appeals, device index, references
+   APPENDIX — argument map, references
    ========================================================= */
 .appendix {
   justify-content: flex-start;
@@ -1571,119 +1564,6 @@
   .argmap__counter > div + div {
     border-left: 0;
     border-top: 1.5px dashed var(--ink);
-  }
-}
-
-.appeals {
-  display: grid;
-  gap: 12px;
-  max-width: 760px;
-}
-
-.appeals__bars {
-  display: grid;
-  gap: 8px;
-}
-
-.appeal-row {
-  display: grid;
-  grid-template-columns: 5.5rem 1fr 2rem;
-  align-items: center;
-  gap: 12px;
-}
-
-.appeal-row__track {
-  height: 18px;
-  background: var(--line);
-}
-
-.appeal-row__fill {
-  display: block;
-  height: 100%;
-  background: var(--appeal-color);
-  transform: scaleX(0);
-  transform-origin: left;
-  transition: transform 1s var(--ease);
-  transition-delay: calc(var(--i, 0) * 120ms + 200ms);
-}
-
-.is-in .appeal-row__fill {
-  transform: scaleX(var(--v));
-}
-
-.appeal-row b {
-  text-align: right;
-  font-variant-numeric: tabular-nums;
-}
-
-.device-index {
-  display: grid;
-  gap: 14px;
-}
-
-.device-index__head {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: space-between;
-  align-items: center;
-  gap: 12px;
-}
-
-.device-index__list {
-  display: grid;
-  border-top: 1.5px solid var(--ink);
-}
-
-.device-row {
-  display: grid;
-  grid-template-columns: 2.5rem minmax(0, 0.9fr) minmax(0, 1.2fr) minmax(0, 1.4fr) auto;
-  align-items: baseline;
-  gap: 8px 18px;
-  padding: 12px 0;
-  border-bottom: 1px solid var(--line-strong);
-}
-
-.device-row[hidden] {
-  display: none;
-}
-
-.device-row__num {
-  color: var(--muted);
-}
-
-.device-row__name {
-  display: grid;
-  justify-items: start;
-  gap: 4px;
-  font-weight: 600;
-}
-
-.device-row__quote {
-  font-family: var(--f-serif);
-  font-style: italic;
-  font-size: 1.15rem;
-  line-height: 1.15;
-}
-
-.device-row__effect {
-  font-size: 0.9rem;
-  color: var(--ink-2);
-}
-
-.device-row__link {
-  font-size: 0.6875rem;
-  white-space: nowrap;
-}
-
-@media (max-width: 860px) {
-  .device-row {
-    grid-template-columns: 2rem 1fr auto;
-  }
-
-  .device-row__quote,
-  .device-row__effect,
-  .device-row__link {
-    grid-column: 2 / -1;
   }
 }
 

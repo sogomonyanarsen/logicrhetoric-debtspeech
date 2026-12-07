@@ -7,7 +7,7 @@ import {
   sectionStartTimes,
   yearsToReach,
 } from '../src/lib/finance';
-import { devices, figures, sections, SPEECH_SECONDS } from '../src/data/speech';
+import { figures, sections, SPEECH_SECONDS } from '../src/data/speech';
 
 describe('speech data', () => {
   it('timed sections add up to exactly five minutes', () => {
@@ -20,10 +20,9 @@ describe('speech data', () => {
   it('$350M is 3.5% of $10B revenue', () => {
     expect(figures.annualRepaymentUsd / (figures.revenue2027BillionsUsd * 1e9)).toBeCloseTo(0.035);
   });
-  it('every device points at an existing section and has a unique id', () => {
-    const ids = new Set(sections.map((s) => s.id));
-    expect(devices.every((d) => ids.has(d.section))).toBe(true);
-    expect(new Set(devices.map((d) => d.id)).size).toBe(devices.length);
+  it('section ids are unique and every section has notes', () => {
+    expect(new Set(sections.map((s) => s.id)).size).toBe(sections.length);
+    expect(sections.every((s) => s.notes.length > 0)).toBe(true);
   });
 });
 

@@ -184,6 +184,7 @@ svg {
   padding: 0 0.12em;
   border: 0.055em solid currentColor;
   border-radius: 0.2em;
+  white-space: nowrap;
   -webkit-box-decoration-break: clone;
   box-decoration-break: clone;
 }

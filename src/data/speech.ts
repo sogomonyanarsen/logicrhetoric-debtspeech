@@ -1,6 +1,5 @@
 /**
- * Single source of truth for every number, section and rhetorical device
- * shown on the page. All figures come from the written assignment and its
+ * Single source of truth for every number and section shown on the page. All figures come from the written assignment and its
  * cited sources (see `references`).
  */
 
@@ -49,7 +48,7 @@ export const sections: readonly Section[] = [
     label: 'The cost',
     seconds: 35,
     notes:
-      'In 2026 the Armenian state budget has allocated 423,124,000,000 drams for debt service. The entire state budget for the years 2026 education, science, culture, sport and youth stood at 422.9 billion drams. Again, check those 2 numbers. Interests on debt consume as much of the state budget as all expenditures on education and sciences combined.',
+      'In 2026 the Armenian state budget has allocated 423,124,000,000 drams for debt service. The entire state budget for the years 2026 education, science, culture, sport and youth stood at 422.9 billion drams. Again, check those 2 numbers. Debt service consumes as much of the state budget as all expenditures on education and sciences combined.',
   },
   {
     id: 'rates',
@@ -63,7 +62,7 @@ export const sections: readonly Section[] = [
     label: 'The risk',
     seconds: 35,
     notes:
-      'There is also a less apparent danger with foreign debt. The Central Bank of Armenia collects taxes in Armenian drams, but repays foreign loans in dollars and euros. Debt in foreign currency is similar to taking out a mortgage in a foreign currency. You sleep soundly as long as the exchange rate stays the same. A drop in the local currency makes the debt more expensive. If the country’s economy is stagnant, the Ministry of Finance assumes the risk. Based on the 2025b document of the Ministry of Finance of the RA, at least 40% of government debt should be in local currency.',
+      'There is also a less apparent danger with foreign debt. The Republic of Armenia collects taxes in Armenian drams, but repays foreign loans in dollars and euros. Debt in foreign currency is similar to taking out a mortgage in a foreign currency. You sleep soundly as long as the exchange rate stays the same. A drop in the local currency makes the debt more expensive. If the country’s economy is stagnant, the Ministry of Finance assumes the risk. Based on the 2025b document of the Ministry of Finance of the RA, at least 40% of government debt should be in local currency.',
   },
   {
     id: 'security',
@@ -77,7 +76,7 @@ export const sections: readonly Section[] = [
     label: 'The plan',
     seconds: 40,
     notes:
-      'Is the goal realistic? The government expects revenues of about 10 billion dollars in 2027. Retiring 350 million would mean the government has about a 3.5 percent budget deficit. The first half of 2026 revenues grew 14.7 percent, and the budget closed with a surplus of 67.3 billion drams. Deficits do not need to be miracles. Each time a foreign loan or bond is repaid, the government can use growing revenues to repay a portion instead of rolling over the full amount. The Finance Minister has already said he wants the public debt to be under 45 percent of GDP. My proposal gives a time limit to that goal.',
+      'Is the goal realistic? The government expects revenues of about 10 billion dollars in 2027. Retiring 350 million a year would mean using about 3.5 percent of the government’s revenues. The first half of 2026 revenues grew 14.7 percent, and the budget closed with a surplus of 67.3 billion drams. Deficits do not need to be miracles. Each time a foreign loan or bond is repaid, the government can use growing revenues to repay a portion instead of rolling over the full amount. The Finance Minister has already said he wants the public debt to be under 45 percent of GDP. My proposal gives a time limit to that goal.',
   },
   {
     id: 'ratio',
@@ -95,10 +94,10 @@ export const sections: readonly Section[] = [
   },
   {
     id: 'logic',
-    label: 'Logic map',
+    label: 'Argument map',
     seconds: 0,
     notes:
-      'Appendix for the instructor: the argument’s logical structure, the rhetorical devices used and the balance of appeals.',
+      'Appendix for the instructor: the argument’s logical structure.',
   },
   {
     id: 'sources',
@@ -139,196 +138,6 @@ export const figures = {
     { year: 2025, percent: 49 },
   ],
 } as const;
-
-export type Appeal = 'logos' | 'pathos' | 'ethos' | 'kairos';
-
-export interface Device {
-  id: string;
-  name: string;
-  appeal: Appeal;
-  quote: string;
-  effect: string;
-  section: SectionId;
-}
-
-export const devices: readonly Device[] = [
-  {
-    id: 'antithesis-title',
-    name: 'Antithesis',
-    appeal: 'pathos',
-    quote: 'Half the Debt, Twice the Freedom',
-    effect: 'Opposed halves (half ↔ twice, debt ↔ freedom) compress the whole thesis into one memorable line.',
-    section: 'thesis',
-  },
-  {
-    id: 'kairos-hook',
-    name: 'Concrete hook',
-    appeal: 'kairos',
-    quote: 'On March 12, 2035 … $750,000,000 in London',
-    effect: 'An exact date, sum and place turn an abstract problem into a deadline that is already on the calendar.',
-    section: 'thesis',
-  },
-  {
-    id: 'statistics',
-    name: 'Statistics',
-    appeal: 'logos',
-    quote: '$6.5 billion … $14.6 billion',
-    effect: 'Two numbers eight years apart let the audience see the trend for themselves.',
-    section: 'context',
-  },
-  {
-    id: 'citation',
-    name: 'Cited authority',
-    appeal: 'ethos',
-    quote: 'Ministry of Finance, ADB, RFE/RL, Armenpress …',
-    effect: 'Eleven official and press sources make every figure checkable and build the speaker’s credibility.',
-    section: 'context',
-  },
-  {
-    id: 'juxtaposition',
-    name: 'Juxtaposition',
-    appeal: 'logos',
-    quote: '423.1 bn for debt service · 422.9 bn for education',
-    effect: 'Placing two nearly equal numbers side by side makes the trade-off impossible to miss.',
-    section: 'service',
-  },
-  {
-    id: 'direct-address',
-    name: 'Direct address',
-    appeal: 'pathos',
-    quote: 'Again, check those 2 numbers.',
-    effect: 'Speaking straight to the listener and repeating the point slows the audience down at the key fact.',
-    section: 'service',
-  },
-  {
-    id: 'metaphor-enslaved',
-    name: 'Metaphor',
-    appeal: 'pathos',
-    quote: 'enslaved to the lending market',
-    effect: 'Frames high interest as a loss of freedom, which echoes “Twice the Freedom” in the title.',
-    section: 'rates',
-  },
-  {
-    id: 'analogy-mortgage',
-    name: 'Analogy',
-    appeal: 'logos',
-    quote: 'similar to taking out a mortgage in a foreign currency',
-    effect: 'Translates sovereign currency risk into a household situation everyone understands.',
-    section: 'currency',
-  },
-  {
-    id: 'imagery-sleep',
-    name: 'Imagery',
-    appeal: 'pathos',
-    quote: 'You sleep soundly as long as the exchange rate stays the same.',
-    effect: 'A calm picture that carries a quiet warning: the calm depends on something you do not control.',
-    section: 'currency',
-  },
-  {
-    id: 'authority-strategy',
-    name: 'Appeal to authority',
-    appeal: 'ethos',
-    quote: 'at least 40% of government debt should be in local currency',
-    effect: 'The government’s own strategy supports the speaker’s point, so it is hard to dismiss.',
-    section: 'currency',
-  },
-  {
-    id: 'metaphor-neighborhood',
-    name: 'Metaphor',
-    appeal: 'pathos',
-    quote: 'a small state in a hard neighborhood',
-    effect: 'Geopolitics in everyday words; the audience fills in the meaning from shared experience.',
-    section: 'security',
-  },
-  {
-    id: 'allusion',
-    name: 'Historical allusion',
-    appeal: 'pathos',
-    quote: '1988 (earthquake) and 2020 (war)',
-    effect: 'Two national traumas show that crises do not wait for good credit, which makes the argument urgent.',
-    section: 'security',
-  },
-  {
-    id: 'hypophora',
-    name: 'Hypophora',
-    appeal: 'logos',
-    quote: 'Is the goal realistic? The government expects revenues of …',
-    effect: 'Raising the doubt and answering it with numbers removes the doubt before anyone voices it.',
-    section: 'realistic',
-  },
-  {
-    id: 'understatement',
-    name: 'Understatement',
-    appeal: 'logos',
-    quote: 'Deficits do not need to be miracles.',
-    effect: 'Playing the goal down makes it sound achievable rather than heroic.',
-    section: 'realistic',
-  },
-  {
-    id: 'authority-minister',
-    name: 'Appeal to authority',
-    appeal: 'ethos',
-    quote: 'The Finance Minister … wants the public debt to be under 45 percent of GDP',
-    effect: 'Ties the proposal to a goal the government already set, so it reads as a deadline, not a revolution.',
-    section: 'realistic',
-  },
-  {
-    id: 'procatalepsis',
-    name: 'Procatalepsis',
-    appeal: 'ethos',
-    quote: 'Some people say the burden has already been alleviated.',
-    effect: 'Stating the strongest objection first shows fairness, then takes it apart.',
-    section: 'ratio',
-  },
-  {
-    id: 'personification',
-    name: 'Personification',
-    appeal: 'logos',
-    quote: 'a ratio cannot pay back a bondholder',
-    effect: 'Turns a statistic into an actor that fails, which shows why the objection misses the point.',
-    section: 'ratio',
-  },
-  {
-    id: 'parallelism-borrow',
-    name: 'Parallelism',
-    appeal: 'pathos',
-    quote: 'borrows the most when it earns the most is robbing the next generation',
-    effect: 'Matched clauses (“the most … the most”) set up a moral verdict that lands hard.',
-    section: 'ratio',
-  },
-  {
-    id: 'parallelism-responsibility',
-    name: 'Parallelism',
-    appeal: 'pathos',
-    quote: 'thrown on the government … thrown on the people',
-    effect: 'Repeating the structure moves responsibility from “them” to “us”.',
-    section: 'close',
-  },
-  {
-    id: 'anaphora',
-    name: 'Anaphora',
-    appeal: 'pathos',
-    quote: 'Let us not … Let us not … Let us …',
-    effect: 'Three lines with the same opening build a rhythm that ends in a call to action.',
-    section: 'close',
-  },
-  {
-    id: 'antithesis-close',
-    name: 'Antithesis',
-    appeal: 'pathos',
-    quote: 'less debt and more property',
-    effect: 'Paired opposites leave the audience with a picture of what success looks like.',
-    section: 'close',
-  },
-  {
-    id: 'antimetabole',
-    name: 'Antimetabole',
-    appeal: 'pathos',
-    quote: 'Either Armenia will manage its debt, or its debt will manage Armenia.',
-    effect: 'Reversing the same words (A–B / B–A) gives the speech a closing line people remember.',
-    section: 'close',
-  },
-];
 
 export interface Reference {
   citation: string;
