@@ -18,6 +18,10 @@
   font-size: 0.6875rem;
 }
 
+.win__bar--end {
+  justify-content: flex-end;
+}
+
 .win__bar .ico {
   color: var(--bg);
 }
