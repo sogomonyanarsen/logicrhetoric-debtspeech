@@ -1,0 +1,870 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>Half the Debt, Twice the Freedom</title>
+    <meta
+      name="description"
+      content="Persuasive speech: Armenia should cut its international debt by half within ten years. Interactive presentation for CHSS112 Logic &amp; Rhetoric, American University of Armenia."
+    />
+    <meta name="author" content="Arsen Sogomonyan" />
+    <meta name="theme-color" content="#f7f6f2" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#0e0e0d" media="(prefers-color-scheme: dark)" />
+    <meta property="og:title" content="Half the Debt, Twice the Freedom" />
+    <meta property="og:description" content="Why Armenia should cut its international debt by 50% by 2036 — a five-minute persuasive speech." />
+    <meta property="og:type" content="website" />
+    <link rel="icon" href="./favicon.svg" type="image/svg+xml" />
+    <script>
+      // Runs before first paint: enables JS-only styles and restores the theme without a flash.
+      (function () {
+        var root = document.documentElement;
+        root.classList.add('js');
+        try {
+          var theme = localStorage.getItem('htd-theme');
+          if (theme === 'dark' || theme === 'light') root.dataset.theme = theme;
+          if (sessionStorage.getItem('htd-intro') === 'seen') root.classList.add('intro-seen');
+        } catch (e) {
+          /* storage unavailable (private mode) — defaults apply */
+        }
+      })();
+    </script>
+    <script type="module" src="/src/main.ts"></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <!-- Icon sprite: referenced with <use href="#i-…">. -->
+    <svg class="sprite" aria-hidden="true" focusable="false">
+      <symbol id="i-spark" viewBox="0 0 48 48">
+        <path d="M24 2c1.6 12.4 9.6 20.4 22 22-12.4 1.6-20.4 9.6-22 22-1.6-12.4-9.6-20.4-22-22C14.4 22.4 22.4 14.4 24 2Z" fill="currentColor" />
+      </symbol>
+      <symbol id="i-coin" viewBox="0 0 48 48">
+        <ellipse cx="24" cy="30" rx="18" ry="8" fill="var(--c-apricot-deep)" />
+        <rect x="6" y="22" width="36" height="8" fill="var(--c-apricot-deep)" />
+        <ellipse cx="24" cy="22" rx="18" ry="8" fill="var(--c-apricot)" stroke="var(--ink)" stroke-width="1.5" />
+        <path d="M6 22v8c0 4.4 8 8 18 8s18-3.6 18-8v-8" fill="none" stroke="var(--ink)" stroke-width="1.5" />
+        <ellipse cx="24" cy="22" rx="10" ry="4" fill="none" stroke="var(--ink)" stroke-width="1.2" opacity=".5" />
+      </symbol>
+      <symbol id="i-news" viewBox="0 0 48 48">
+        <rect x="6" y="8" width="32" height="34" rx="3" fill="var(--paper)" stroke="var(--ink)" stroke-width="2" />
+        <path d="M38 16h4v22a4 4 0 0 1-4 4" fill="none" stroke="var(--ink)" stroke-width="2" />
+        <rect x="11" y="13" width="22" height="9" rx="1" fill="var(--c-red)" />
+        <path d="M11 27h22M11 32h22M11 37h14" stroke="var(--ink)" stroke-width="2" stroke-linecap="round" />
+      </symbol>
+      <symbol id="i-scale" viewBox="0 0 48 48">
+        <path d="M24 6v34M10 42h28M8 12h32" stroke="var(--ink)" stroke-width="2.4" stroke-linecap="round" />
+        <path d="M8 12 2 26h12L8 12Zm32 0-6 14h12l-6-14Z" fill="none" stroke="var(--ink)" stroke-width="1.8" stroke-linejoin="round" />
+        <path d="M2 26a6 4 0 0 0 12 0Z" fill="var(--c-red)" />
+        <path d="M34 26a6 4 0 0 0 12 0Z" fill="var(--c-blue)" />
+        <circle cx="24" cy="12" r="3" fill="var(--c-apricot)" stroke="var(--ink)" stroke-width="1.5" />
+      </symbol>
+      <symbol id="i-chain" viewBox="0 0 64 40">
+        <rect x="3" y="9" width="32" height="22" rx="11" fill="none" stroke="var(--c-red)" stroke-width="6" />
+        <rect x="29" y="9" width="32" height="22" rx="11" fill="none" stroke="var(--ink)" stroke-width="6" />
+      </symbol>
+      <symbol id="i-house" viewBox="0 0 48 48">
+        <path d="M6 22 24 7l18 15v19H6Z" fill="var(--paper)" stroke="var(--ink)" stroke-width="2.4" stroke-linejoin="round" />
+        <rect x="19" y="28" width="10" height="13" fill="var(--c-red)" />
+        <circle cx="35" cy="14" r="6" fill="var(--c-apricot)" stroke="var(--ink)" stroke-width="1.6" />
+        <path d="M33.5 12.5h3M33.5 15.5h3M35 11v6" stroke="var(--ink)" stroke-width="1.2" />
+      </symbol>
+      <symbol id="i-shield" viewBox="0 0 48 48">
+        <path d="M24 4 40 10v12c0 11-7 18-16 22C15 40 8 33 8 22V10Z" fill="var(--c-blue)" stroke="var(--ink)" stroke-width="2" />
+        <path d="M24 4v40" stroke="var(--paper)" stroke-width="1.5" opacity=".6" />
+        <path d="m17 24 5 5 9-10" fill="none" stroke="var(--paper)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+      </symbol>
+      <symbol id="i-sprout" viewBox="0 0 48 48">
+        <path d="M24 44V22" stroke="var(--c-leaf-deep)" stroke-width="3" stroke-linecap="round" />
+        <path d="M24 24C24 12 14 6 4 8c0 10 8 17 20 16Z" fill="var(--c-leaf)" />
+        <path d="M24 20c0-9 8-14 18-13 0 9-7 14-18 13Z" fill="var(--c-leaf-deep)" />
+      </symbol>
+      <symbol id="i-moon" viewBox="0 0 48 48">
+        <path d="M30 6a18 18 0 1 0 12 30A16 16 0 0 1 30 6Z" fill="var(--c-apricot)" stroke="var(--ink)" stroke-width="2" />
+        <path d="M34 10h6l-6 7h6" fill="none" stroke="var(--ink)" stroke-width="1.6" stroke-linejoin="round" />
+      </symbol>
+      <symbol id="i-question" viewBox="0 0 48 48">
+        <circle cx="24" cy="24" r="20" fill="var(--c-apricot)" stroke="var(--ink)" stroke-width="2" />
+        <path d="M18 18a6 6 0 1 1 9 5c-2 1.2-3 2.4-3 5" fill="none" stroke="var(--ink)" stroke-width="3" stroke-linecap="round" />
+        <circle cx="24" cy="35" r="2.2" fill="var(--ink)" />
+      </symbol>
+      <symbol id="i-ratio" viewBox="0 0 48 48">
+        <rect x="8" y="4" width="32" height="14" rx="3" fill="var(--c-red)" />
+        <path d="M4 24h40" stroke="var(--ink)" stroke-width="3" stroke-linecap="round" />
+        <rect x="4" y="30" width="40" height="14" rx="3" fill="var(--c-blue)" />
+      </symbol>
+      <symbol id="i-hand" viewBox="0 0 48 48">
+        <path d="M6 30h10l8 4h10a3 3 0 0 0 0-6h-8" fill="none" stroke="var(--ink)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+        <path d="M16 30v12M6 42h10" stroke="var(--ink)" stroke-width="2.4" stroke-linecap="round" />
+        <circle cx="32" cy="14" r="8" fill="var(--c-leaf)" stroke="var(--ink)" stroke-width="2" />
+        <path d="M32 10v8M28 14h8" stroke="var(--ink)" stroke-width="1.8" stroke-linecap="round" />
+      </symbol>
+    </svg>
+
+    <!-- Intro loader (JS only, once per session) -->
+    <div class="intro" aria-hidden="true">
+      <div class="intro__word"><span>Half</span><span class="intro__div">÷</span><span>2</span></div>
+      <div class="intro__count mono">Loading <span data-intro-count>0</span>%</div>
+    </div>
+
+    <!-- Fixed backdrop grid, like a ledger -->
+    <div class="backdrop" aria-hidden="true">
+      <span class="backdrop__v" style="--x: 25%"></span>
+      <span class="backdrop__v" style="--x: 50%"></span>
+      <span class="backdrop__v" style="--x: 75%"></span>
+      <span class="backdrop__h" style="--y: 33.333%"></span>
+      <span class="backdrop__h" style="--y: 66.666%"></span>
+    </div>
+
+    <!-- Speech time progress, segmented by section budget -->
+    <div class="pace" aria-hidden="true">
+      <div class="pace__segments" data-pace-segments></div>
+      <div class="pace__fill" data-pace-fill></div>
+    </div>
+
+    <header class="hud">
+      <a class="hud__brand mono" href="#thesis" data-nav-link>Half<span aria-hidden="true">/</span>Twice</a>
+      <button class="hud__btn mono" type="button" data-theme-toggle aria-pressed="false">Flip the ledger</button>
+      <div class="timer" data-timer data-state="idle">
+        <span class="timer__label mono">Speech time</span>
+        <button class="timer__display" type="button" data-timer-toggle aria-label="Start speech timer">
+          <span data-timer-value>05:00</span>
+        </button>
+        <span class="timer__status mono" data-timer-status aria-live="polite">Press T to start</span>
+        <button class="timer__reset mono" type="button" data-timer-reset aria-label="Reset speech timer">Reset</button>
+      </div>
+    </header>
+
+    <nav class="index" aria-label="Sections">
+      <ol class="index__list" data-index-list></ol>
+    </nav>
+
+    <main id="main">
+      <!-- 00 · THESIS ------------------------------------------------------ -->
+      <section class="sec hero" id="thesis" data-section aria-labelledby="t-thesis">
+        <h1 class="hero__title display" id="t-thesis" data-reveal>
+          <mark class="rh" data-rh="Antithesis">Half the Debt,<br />Twice the Freedom.</mark>
+        </h1>
+
+        <figure class="stone" data-stone aria-label="Illustration: a floating rock of debt split in half, with a young apricot tree growing on the half that stays.">
+          <svg class="stone__art" viewBox="0 0 1000 640" role="presentation">
+            <defs>
+              <clipPath id="clip-left">
+                <path d="M0 0h300v140l-12 60 30 62-22 68 16 70-20 80H0Z" />
+              </clipPath>
+              <clipPath id="clip-right">
+                <path d="M300 0h300v480H292l20-80-16-70 22-68-30-62 12-60Z" />
+              </clipPath>
+              <radialGradient id="g-shadow" cx="50%" cy="50%" r="50%">
+                <stop offset="0" stop-color="var(--ink)" stop-opacity=".18" />
+                <stop offset="1" stop-color="var(--ink)" stop-opacity="0" />
+              </radialGradient>
+              <g id="rock">
+                <g stroke="#ffffff" stroke-opacity=".28" stroke-width="1" stroke-linejoin="round">
+                  <polygon points="70,200 150,160 250,200 100,232" fill="#e6e5e0" />
+                  <polygon points="150,160 255,142 250,200" fill="#f1f0ec" />
+                  <polygon points="255,142 370,148 380,205 250,200" fill="#e9e8e3" />
+                  <polygon points="370,148 470,170 380,205" fill="#f3f2ee" />
+                  <polygon points="470,170 535,205 500,238 380,205" fill="#e1e0db" />
+                  <polygon points="500,238 395,256 380,205" fill="#d9d8d3" />
+                  <polygon points="395,256 285,262 250,200 380,205" fill="#e3e2dd" />
+                  <polygon points="285,262 170,250 250,200" fill="#dcdbd6" />
+                  <polygon points="170,250 100,232 250,200" fill="#e8e7e2" />
+                  <polygon points="70,200 100,232 110,300" fill="#a9a8a2" />
+                  <polygon points="100,232 170,250 205,345 110,300" fill="#c4c3bd" />
+                  <polygon points="170,250 285,262 300,360 205,345" fill="#b4b3ad" />
+                  <polygon points="285,262 395,256 405,335 300,360" fill="#a6a59f" />
+                  <polygon points="395,256 500,238 490,285 405,335" fill="#979690" />
+                  <polygon points="500,238 535,205 490,285" fill="#8a8984" />
+                  <polygon points="110,300 205,345 190,410" fill="#908f89" />
+                  <polygon points="205,345 300,360 300,425 190,410" fill="#807f7a" />
+                  <polygon points="300,360 405,335 395,400 300,425" fill="#706f6a" />
+                  <polygon points="405,335 490,285 395,400" fill="#64635e" />
+                  <polygon points="190,410 300,425 290,475" fill="#5b5a56" />
+                  <polygon points="300,425 395,400 290,475" fill="#4c4b47" />
+                </g>
+                <g fill="var(--c-leaf)" opacity=".85">
+                  <path d="M120 196c6-10 14-12 22-10-7 3-12 7-14 14Z" />
+                  <path d="M430 178c8-8 16-8 22-4-8 1-14 4-18 10Z" />
+                  <path d="M340 236c6-8 14-9 20-6-7 2-12 5-15 10Z" />
+                </g>
+              </g>
+            </defs>
+
+            <ellipse cx="500" cy="600" rx="210" ry="22" fill="url(#g-shadow)" class="stone__shadow" />
+
+            <g class="stone__float">
+              <g transform="translate(200 80)">
+                <g class="stone__half stone__half--right">
+                  <use href="#rock" clip-path="url(#clip-right)" />
+                </g>
+                <g class="stone__half stone__half--left">
+                  <use href="#rock" clip-path="url(#clip-left)" />
+                </g>
+                <path class="stone__crack" d="M300 140l-12 60 30 62-22 68 16 70-20 80" fill="none" />
+
+                <!-- Young apricot tree growing on the half that stays -->
+                <g class="stone__tree">
+                  <path d="M206 192c-2-30 6-58 10-92" stroke="#6b4a2b" stroke-width="5" fill="none" stroke-linecap="round" />
+                  <path d="M211 140c14-10 26-12 38-24M213 118c-12-8-22-18-26-30" stroke="#6b4a2b" stroke-width="3" fill="none" stroke-linecap="round" />
+                  <g fill="var(--c-leaf)">
+                    <ellipse cx="252" cy="110" rx="16" ry="8" transform="rotate(-30 252 110)" />
+                    <ellipse cx="184" cy="84" rx="16" ry="8" transform="rotate(50 184 84)" />
+                    <ellipse cx="218" cy="92" rx="18" ry="9" transform="rotate(-80 218 92)" />
+                    <ellipse cx="236" cy="128" rx="13" ry="6.5" transform="rotate(20 236 128)" />
+                  </g>
+                  <g fill="var(--c-leaf-deep)">
+                    <ellipse cx="200" cy="104" rx="14" ry="7" transform="rotate(30 200 104)" />
+                    <ellipse cx="232" cy="80" rx="13" ry="6.5" transform="rotate(-50 232 80)" />
+                  </g>
+                  <circle cx="244" cy="122" r="9" fill="var(--c-apricot)" />
+                  <circle cx="241" cy="119" r="3" fill="#fff" opacity=".5" />
+                  <circle cx="192" cy="96" r="8" fill="var(--c-apricot)" />
+                  <circle cx="189" cy="93" r="2.6" fill="#fff" opacity=".5" />
+                </g>
+              </g>
+            </g>
+
+            <!-- Leader lines for the callouts (hidden on small screens) -->
+            <g class="stone__leaders" fill="none">
+              <polyline points="20,236 250,236 409,186" />
+              <rect x="403" y="180" width="12" height="12" />
+              <polyline points="20,442 230,442 296,336" />
+              <rect x="290" y="330" width="12" height="12" />
+              <polyline points="980,236 770,236 696,256" />
+              <rect x="690" y="250" width="12" height="12" />
+              <polyline points="980,442 760,442 518,420" />
+              <rect x="512" y="414" width="12" height="12" />
+            </g>
+            <text class="stone__cut-label" x="530" y="370">÷ 2</text>
+          </svg>
+
+          <figcaption class="stone__callouts">
+            <p class="callout mono" style="--cx: 2%; --cy: 60%">
+              <strong>Fifth Eurobond</strong>
+              $750,000,000 due<br />12 March 2035 · London
+            </p>
+            <p class="callout mono callout--right" style="--cx: 98%; --cy: 28%">
+              <strong>The only major payment</strong>
+              Armenia must make<br />in the next ten years
+            </p>
+            <p class="callout mono callout--right" style="--cx: 98%; --cy: 60%">
+              <strong>The cut</strong>
+              International debt<br />≈ $7B → ≈ $3.5B by 2036
+            </p>
+            <p class="callout mono" style="--cx: 2%; --cy: 28%">
+              <strong>What grows instead</strong>
+              Room in the budget<br />for the next generation
+            </p>
+          </figcaption>
+        </figure>
+
+        <aside class="win hero__card" aria-label="About this speech" data-reveal style="--d: 2">
+          <div class="win__bar mono"><span>Persuasive speech</span><span>/05:00</span></div>
+          <div class="win__body mono">
+            <p>CHSS112 · Logic &amp; Rhetoric</p>
+            <p>American University of Armenia</p>
+            <p class="hero__by">Arsen Sogomonyan</p>
+          </div>
+        </aside>
+
+        <nav class="hero__threads" aria-label="The case in five reasons" data-reveal style="--d: 3">
+          <p class="mono hero__threads-title">[ The case in five ]</p>
+          <ol class="threads">
+            <li><a href="#service" data-nav-link><span class="mono">01.</span> It costs as much as education</a></li>
+            <li><a href="#rates" data-nav-link><span class="mono">02.</span> Borrowing got pricier</a></li>
+            <li><a href="#currency" data-nav-link><span class="mono">03.</span> Currency risk</a></li>
+            <li><a href="#security" data-nav-link><span class="mono">04.</span> National security</a></li>
+            <li><a href="#realistic" data-nav-link><span class="mono">05.</span> It is affordable</a></li>
+          </ol>
+        </nav>
+
+        <aside class="win win--accent hero__ask" aria-labelledby="ask-title" data-reveal style="--d: 4">
+          <div class="win__bar mono"><span id="ask-title">The ask <svg class="ico ico--sm"><use href="#i-spark" /></svg></span><span>2026 → 2036</span></div>
+          <div class="win__body">
+            <p class="hero__ask-text">
+              Cut Armenia’s <strong>international debt by 50%</strong> within ten years.
+            </p>
+            <p class="mono hero__countdown-label">
+              <mark class="rh" data-rh="Concrete hook">$750M is due in London in</mark>
+            </p>
+            <p class="countdown mono" data-countdown aria-live="off">
+              <span><b data-cd="days">0000</b> days</span>
+              <span><b data-cd="hours">00</b>h</span>
+              <span><b data-cd="minutes">00</b>m</span>
+              <span><b data-cd="seconds">00</b>s</span>
+            </p>
+          </div>
+        </aside>
+      </section>
+
+      <!-- 01 · CONTEXT ----------------------------------------------------- -->
+      <section class="sec" id="context" data-section aria-labelledby="t-context">
+        <div class="sec__head" data-sec-head></div>
+        <h2 class="statement" id="t-context" data-reveal>
+          When we hear the word
+          <span class="pill">debt</span> <svg class="ico"><use href="#i-news" /></svg>
+          we see a number on the news. Here is that number
+          <span class="serif">in context.</span>
+        </h2>
+
+        <div class="split">
+          <figure class="waffle-chart" data-reveal aria-labelledby="waffle-cap">
+            <div class="waffle-chart__cols">
+              <div class="waffle-col">
+                <p class="waffle-col__value"><mark class="rh rh--quiet" data-rh="Statistics"><span data-count-to="6.5" data-prefix="$" data-suffix="B">$6.5B</span></mark></p>
+                <div class="waffle" data-waffle="65" data-tone="muted"></div>
+                <p class="mono waffle-col__label">2018</p>
+              </div>
+              <div class="waffle-col waffle-col--now">
+                <p class="waffle-col__value"><span data-count-to="14.6" data-prefix="$" data-suffix="B">$14.6B</span></p>
+                <div class="waffle" data-waffle="146" data-tone="red"></div>
+                <p class="mono waffle-col__label">Mid-2026</p>
+              </div>
+              <p class="waffle-chart__badge" aria-hidden="true"><span>×2.25</span><small class="mono">in 8 years</small></p>
+            </div>
+            <figcaption class="mono caption" id="waffle-cap">
+              Armenia’s total government debt. Each square = $100 million. Source: Zargarian, 2026.
+            </figcaption>
+          </figure>
+
+          <div class="stack">
+            <article class="stat-card" data-reveal style="--d: 1">
+              <p class="mono stat-card__kicker">Owed abroad · 2025</p>
+              <p class="stat-card__value"><span data-count-to="7" data-prefix="$" data-suffix="B">$7B</span></p>
+              <p class="stat-card__text">
+                International debt — owed to foreign banks and institutions. <strong>This is the part the speech targets.</strong>
+              </p>
+              <div class="halfbar" aria-hidden="true"><span class="halfbar__keep"></span><span class="halfbar__cut"></span></div>
+              <p class="mono halfbar__legend"><span>Keep ≈ $3.5B</span><span>Retire ≈ $3.5B</span></p>
+              <p class="mono caption">Source: Asian Development Bank, 2026.</p>
+            </article>
+            <div class="devices" data-devices="context"></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 02 · SERVICE ----------------------------------------------------- -->
+      <section class="sec" id="service" data-section aria-labelledby="t-service">
+        <div class="sec__head" data-sec-head></div>
+        <h2 class="statement" id="t-service" data-reveal>
+          In 2026, interest on our debt takes
+          <span class="pill pill--red">as much</span> <svg class="ico"><use href="#i-scale" /></svg>
+          of the budget as education, science, culture, sport and youth
+          <span class="serif">combined.</span>
+        </h2>
+
+        <div class="split split--wide">
+          <figure class="scale" data-reveal aria-labelledby="scale-cap">
+            <svg class="scale__svg" viewBox="0 0 600 340" role="img" aria-label="A balance scale almost perfectly level: debt service on the left, education and related sectors on the right.">
+              <path class="scale__stand" d="M300 70v232M232 312h136" />
+              <path class="scale__foot" d="M250 312l50-24 50 24Z" />
+              <g class="scale__beam">
+                <path class="scale__bar" d="M86 70h428" />
+                <g class="scale__pan scale__pan--left">
+                  <path class="scale__string" d="M86 70 38 190M86 70l48 120" />
+                  <path class="scale__dish" d="M26 190h120a60 22 0 0 1-120 0Z" />
+                  <g class="scale__load">
+                    <rect x="52" y="168" width="68" height="10" rx="3" fill="var(--c-red)" />
+                    <rect x="58" y="158" width="58" height="10" rx="3" fill="var(--c-red-soft)" />
+                    <rect x="54" y="178" width="66" height="10" rx="3" fill="var(--c-red)" opacity=".75" />
+                    <rect x="62" y="148" width="50" height="10" rx="3" fill="var(--c-red)" />
+                  </g>
+                </g>
+                <g class="scale__pan scale__pan--right">
+                  <path class="scale__string" d="M514 70l-48 120M514 70l48 120" />
+                  <path class="scale__dish" d="M454 190h120a60 22 0 0 1-120 0Z" />
+                  <g class="scale__load">
+                    <rect x="478" y="170" width="72" height="16" rx="2" fill="var(--c-blue)" />
+                    <rect x="484" y="156" width="62" height="14" rx="2" fill="var(--c-apricot)" />
+                    <rect x="480" y="144" width="66" height="12" rx="2" fill="var(--c-leaf)" />
+                    <path d="M490 150h44M488 177h50M494 162h38" stroke="#fff" stroke-opacity=".6" stroke-width="2" />
+                  </g>
+                </g>
+                <circle class="scale__pivot" cx="300" cy="70" r="9" />
+              </g>
+            </svg>
+            <div class="scale__labels">
+              <p><span class="mono dot dot--red">Debt service</span><b>423.1</b><span class="mono">bn AMD</span></p>
+              <p><span class="mono dot dot--blue">Education · science · culture · sport · youth</span><b>422.9</b><span class="mono">bn AMD</span></p>
+            </div>
+            <figcaption class="mono caption" id="scale-cap">2026 state budget. Sources: News.am, 2025; Armenpress, 2026a.</figcaption>
+          </figure>
+
+          <div class="stack">
+            <div class="ledger" data-reveal style="--d: 1" role="table" aria-label="The two numbers, digit by digit">
+              <div class="ledger__row" role="row">
+                <span class="mono" role="rowheader">Debt service</span>
+                <span class="ledger__num" role="cell">423 124 000 000</span>
+              </div>
+              <div class="ledger__row" role="row">
+                <span class="mono" role="rowheader">Education &amp; co.</span>
+                <span class="ledger__num" role="cell">422 900 000 000</span>
+              </div>
+              <div class="ledger__row ledger__row--diff" role="row">
+                <span class="mono" role="rowheader">Difference</span>
+                <span class="ledger__num" role="cell">224 000 000 <small class="mono">0.05%</small></span>
+              </div>
+            </div>
+            <p class="aside-quote serif" data-reveal style="--d: 2">
+              <mark class="rh" data-rh="Direct address">“Again, check those two numbers.”</mark>
+            </p>
+            <div class="devices" data-devices="service"></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 03 · RATES ------------------------------------------------------- -->
+      <section class="sec" id="rates" data-section aria-labelledby="t-rates">
+        <div class="sec__head" data-sec-head></div>
+        <h2 class="statement" id="t-rates" data-reveal>
+          Debt comes at a cost —
+          <span class="pill">and that cost</span> keeps
+          <span class="serif">growing.</span>
+        </h2>
+
+        <div class="split">
+          <figure class="slope" data-reveal aria-labelledby="slope-cap">
+            <svg class="slope__svg" viewBox="0 0 520 300" role="img" aria-label="Armenia's borrowing rate rose from about 3.9 percent in 2021 to 7.1 percent in 2025.">
+              <g class="chart-grid">
+                <path d="M60 260h420M60 205h420M60 150h420M60 95h420M60 40h420" />
+              </g>
+              <g class="chart-axis mono">
+                <text x="48" y="264">0%</text>
+                <text x="48" y="154">4%</text>
+                <text x="48" y="44">8%</text>
+              </g>
+              <path class="slope__area" d="M120 152.8 L420 64.8 L420 260 L120 260Z" />
+              <path class="slope__line" d="M120 152.8 L420 64.8" pathLength="1" />
+              <circle class="slope__dot" cx="120" cy="152.8" r="9" />
+              <circle class="slope__dot slope__dot--hot" cx="420" cy="64.8" r="11" />
+              <text class="slope__value" x="120" y="128" text-anchor="middle">3.9%</text>
+              <text class="slope__value slope__value--hot" x="420" y="38" text-anchor="middle">7.1%</text>
+              <text class="chart-axis mono" x="120" y="285" text-anchor="middle">2021</text>
+              <text class="chart-axis mono" x="420" y="285" text-anchor="middle">2025</text>
+              <text class="slope__delta mono" x="300" y="150" text-anchor="middle">+3.2 pts ≈ ×1.8</text>
+            </svg>
+            <figcaption class="mono caption" id="slope-cap">Armenia’s borrowing rate on Eurobonds. Source: Azatutyun, 2025.</figcaption>
+          </figure>
+
+          <div class="stack">
+            <section class="calc win" data-reveal style="--d: 1" aria-labelledby="calc-title" data-interest-calc>
+              <div class="win__bar mono"><span id="calc-title">Try it: one $750M bond</span><span>per year</span></div>
+              <div class="win__body">
+                <div class="chips" role="group" aria-label="Preset rates">
+                  <button class="chip mono" type="button" data-rate="3.9">2021 · 3.9%</button>
+                  <button class="chip mono" type="button" data-rate="7.1" aria-pressed="true">2025 · 7.1%</button>
+                </div>
+                <label class="range">
+                  <span class="mono range__label">Interest rate <output data-rate-out>7.1%</output></span>
+                  <input type="range" min="1" max="10" step="0.1" value="7.1" data-rate-input aria-describedby="calc-result" />
+                </label>
+                <div class="bars" aria-hidden="true">
+                  <div class="bars__row"><span class="mono">At 3.9%</span><span class="bars__track"><span class="bars__fill bars__fill--muted" data-bar-base></span></span><b data-base-out>$29.3M</b></div>
+                  <div class="bars__row"><span class="mono" data-cur-label>At 7.1%</span><span class="bars__track"><span class="bars__fill bars__fill--red" data-bar-cur></span></span><b data-cur-out>$53.3M</b></div>
+                </div>
+                <p class="calc__result" id="calc-result" aria-live="polite" data-calc-result>
+                  <strong>+$24M every year</strong> for the same money.
+                </p>
+              </div>
+            </section>
+          </div>
+        </div>
+
+        <p class="statement statement--sm" data-reveal>
+          The higher the rate, the more a country becomes
+          <mark class="rh" data-rh="Metaphor">enslaved</mark>
+          <svg class="ico ico--wide"><use href="#i-chain" /></svg>
+          to the lending market. It can hardly set its own terms.
+        </p>
+        <div class="devices devices--row" data-devices="rates"></div>
+      </section>
+
+      <!-- 04 · CURRENCY ---------------------------------------------------- -->
+      <section class="sec" id="currency" data-section aria-labelledby="t-currency">
+        <div class="sec__head" data-sec-head></div>
+        <h2 class="statement" id="t-currency" data-reveal>
+          Foreign debt is like a
+          <mark class="rh" data-rh="Analogy"><span class="pill">mortgage</span></mark>
+          <svg class="ico"><use href="#i-house" /></svg>
+          in a foreign <span class="serif">currency.</span>
+        </h2>
+
+        <div class="analogy" data-reveal style="--d: 1">
+          <div class="analogy__side">
+            <p class="mono analogy__kicker">Your family</p>
+            <p>Earns its salary in <b>drams</b>.</p>
+            <p>Pays its mortgage in <b>dollars</b>.</p>
+          </div>
+          <div class="analogy__eq" aria-hidden="true">=</div>
+          <div class="analogy__side">
+            <p class="mono analogy__kicker">Armenia</p>
+            <p>Collects taxes in <b>drams</b>.</p>
+            <p>Repays foreign loans in <b>dollars &amp; euros</b>.</p>
+          </div>
+        </div>
+
+        <div class="split">
+          <section class="win fx" data-reveal style="--d: 2" aria-labelledby="fx-title" data-fx>
+            <div class="win__bar mono"><span id="fx-title">Try it: the dram weakens</span><span>$1B repayment</span></div>
+            <div class="win__body">
+              <label class="range">
+                <span class="mono range__label">Dollar gets more expensive by <output data-fx-out>0%</output></span>
+                <input type="range" min="0" max="40" step="1" value="0" data-fx-input aria-describedby="fx-result" />
+              </label>
+              <div class="fx__meter" aria-hidden="true">
+                <span class="fx__base"></span>
+                <span class="fx__extra" data-fx-extra></span>
+              </div>
+              <p class="fx__result" id="fx-result" aria-live="polite">
+                The same $1B now costs <b data-fx-cost>390 bn AMD</b>
+                <span class="fx__delta" data-fx-delta>(+0 bn AMD)</span>
+              </p>
+              <p class="fx__mood mono" data-fx-mood>
+                <svg class="ico ico--sm"><use href="#i-moon" /></svg> <span data-fx-mood-text>Sleeping soundly</span>
+              </p>
+              <p class="mono caption">Illustrative rate: 390 AMD per $1. Same debt in dollars — only the exchange rate moves.</p>
+            </div>
+          </section>
+
+          <div class="stack">
+            <p class="statement statement--sm" data-reveal>
+              <mark class="rh" data-rh="Imagery">You sleep soundly as long as the exchange rate stays the same.</mark>
+            </p>
+            <figure class="donut" data-reveal style="--d: 1" aria-labelledby="donut-cap">
+              <svg viewBox="0 0 140 140" class="donut__svg" role="img" aria-label="Target: at least 40 percent of government debt in drams.">
+                <circle class="donut__track" cx="70" cy="70" r="54" />
+                <circle class="donut__value" cx="70" cy="70" r="54" pathLength="100" />
+                <text x="70" y="78" text-anchor="middle" class="donut__text">≥40%</text>
+              </svg>
+              <figcaption id="donut-cap">
+                <strong>The Ministry’s own rule:</strong> at least 40% of government debt should be in local currency.
+                <span class="mono caption">Debt management strategy 2026–2028 (Ministry of Finance, 2025b).</span>
+              </figcaption>
+            </figure>
+          </div>
+        </div>
+        <div class="devices devices--row" data-devices="currency"></div>
+      </section>
+
+      <!-- 05 · SECURITY ---------------------------------------------------- -->
+      <section class="sec" id="security" data-section aria-labelledby="t-security">
+        <div class="sec__head" data-sec-head></div>
+        <h2 class="statement" id="t-security" data-reveal>
+          A small state in a
+          <mark class="rh" data-rh="Metaphor"><span class="pill">hard neighborhood</span></mark>
+          <svg class="ico"><use href="#i-shield" /></svg>
+          needs the ability to <span class="serif">borrow.</span>
+        </h2>
+
+        <figure class="timeline" data-reveal style="--d: 1" aria-labelledby="timeline-cap">
+          <ol class="timeline__list">
+            <li class="timeline__item timeline__item--shock" style="--at: 0%">
+              <span class="mono timeline__year">1988</span>
+              <span class="timeline__text"><mark class="rh" data-rh="Allusion">Spitak earthquake</mark></span>
+            </li>
+            <li class="timeline__item timeline__item--shock" style="--at: 66.7%">
+              <span class="mono timeline__year">2020</span>
+              <span class="timeline__text">War</span>
+            </li>
+            <li class="timeline__item timeline__item--now" style="--at: 79.2%">
+              <span class="mono timeline__year">2026</span>
+              <span class="timeline__text">Today</span>
+            </li>
+            <li class="timeline__item" style="--at: 97.9%">
+              <span class="mono timeline__year">2035</span>
+              <span class="timeline__text">$750M due</span>
+            </li>
+          </ol>
+          <figcaption class="timeline__caption">
+            Not all dangers strike when your credit rating is good.
+          </figcaption>
+        </figure>
+
+        <ol class="chain" aria-label="Why lower debt protects the country">
+          <li class="chain__step" data-reveal style="--d: 1"><span class="mono">01</span>Prudent debt management</li>
+          <li class="chain__step" data-reveal style="--d: 2"><span class="mono">02</span>Stronger credit rating</li>
+          <li class="chain__step" data-reveal style="--d: 3"><span class="mono">03</span>Lower borrowing costs</li>
+          <li class="chain__step chain__step--goal" data-reveal style="--d: 4"><span class="mono">04</span>Room to borrow when a crisis hits</li>
+        </ol>
+        <div class="devices devices--row" data-devices="security"></div>
+      </section>
+
+      <!-- 06 · REALISTIC --------------------------------------------------- -->
+      <section class="sec" id="realistic" data-section aria-labelledby="t-realistic">
+        <div class="sec__head" data-sec-head></div>
+        <h2 class="statement" id="t-realistic" data-reveal>
+          <mark class="rh" data-rh="Hypophora">Is the goal realistic?</mark>
+          <svg class="ico"><use href="#i-question" /></svg>
+          <span class="serif">Do the math.</span>
+        </h2>
+
+        <div class="equation" data-reveal style="--d: 1" aria-label="Half of 7 billion dollars over 10 years is 350 million a year, about 3.5 percent of a 10 billion dollar budget.">
+          <div class="equation__term"><b>$7B ÷ 2</b><span class="mono">debt to retire</span></div>
+          <span class="equation__op" aria-hidden="true">÷</span>
+          <div class="equation__term"><b>10</b><span class="mono">years</span></div>
+          <span class="equation__op" aria-hidden="true">=</span>
+          <div class="equation__term equation__term--hot"><b>$350M</b><span class="mono">a year</span></div>
+          <span class="equation__op" aria-hidden="true">≈</span>
+          <div class="equation__term"><b>3.5%</b><span class="mono">of $10B revenue (2027)</span></div>
+        </div>
+
+        <div class="split split--wide">
+          <section class="win plan" data-reveal style="--d: 2" aria-labelledby="plan-title" data-plan>
+            <div class="win__bar mono"><span id="plan-title">Try it: the repayment plan</span><span>international debt</span></div>
+            <div class="win__body">
+              <svg class="plan__svg" viewBox="0 0 640 280" role="img" aria-labelledby="plan-summary" data-plan-svg></svg>
+              <label class="range">
+                <span class="mono range__label">Repay per year <output data-plan-out>$350M</output></span>
+                <input type="range" min="100" max="700" step="25" value="350" data-plan-input aria-describedby="plan-summary" />
+              </label>
+              <p class="plan__summary" id="plan-summary" aria-live="polite" data-plan-summary></p>
+            </div>
+          </section>
+
+          <div class="stack">
+            <div class="tiles">
+              <article class="tile" data-reveal style="--d: 1">
+                <b>+14.7%</b>
+                <span>revenue growth, first half of 2026</span>
+                <span class="mono caption">ARKA, 2026a</span>
+              </article>
+              <article class="tile" data-reveal style="--d: 2">
+                <b>67.3 bn</b>
+                <span>AMD budget surplus, first half of 2026</span>
+                <span class="mono caption">ARKA, 2026a</span>
+              </article>
+              <article class="tile tile--blue" data-reveal style="--d: 3">
+                <b>&lt; 45%</b>
+                <span>of GDP: the Finance Minister’s own debt target. This plan adds a deadline.</span>
+                <span class="mono caption">ARKA, 2026b</span>
+              </article>
+            </div>
+            <p class="aside-quote serif" data-reveal style="--d: 3">
+              <mark class="rh" data-rh="Understatement">“Deficits do not need to be miracles.”</mark>
+            </p>
+          </div>
+        </div>
+
+        <figure class="roll" data-reveal aria-labelledby="roll-cap">
+          <figcaption class="mono roll__cap" id="roll-cap">When a $750M bond comes due …</figcaption>
+          <div class="roll__row">
+            <span class="mono roll__tag">Today: roll over</span>
+            <span class="roll__bar roll__bar--old">$750M</span>
+            <span class="roll__arrow" aria-hidden="true">→</span>
+            <span class="roll__bar roll__bar--new">new $750M bond</span>
+          </div>
+          <div class="roll__row">
+            <span class="mono roll__tag">Proposal: repay part</span>
+            <span class="roll__bar roll__bar--old">$750M</span>
+            <span class="roll__arrow" aria-hidden="true">→</span>
+            <span class="roll__split">
+              <span class="roll__bar roll__bar--new" style="--w: 53%">new $400M</span>
+              <span class="roll__bar roll__bar--paid" style="--w: 47%">$350M repaid</span>
+            </span>
+          </div>
+        </figure>
+        <div class="devices devices--row" data-devices="realistic"></div>
+      </section>
+
+      <!-- 07 · RATIO ------------------------------------------------------- -->
+      <section class="sec" id="ratio" data-section aria-labelledby="t-ratio">
+        <div class="sec__head" data-sec-head></div>
+        <h2 class="statement" id="t-ratio" data-reveal>
+          <mark class="rh" data-rh="Procatalepsis">“Some people say the burden has already been alleviated.”</mark>
+        </h2>
+
+        <div class="versus" data-reveal style="--d: 1">
+          <figure class="versus__card">
+            <p class="mono versus__kicker">What the ratio says</p>
+            <svg viewBox="0 0 260 170" class="versus__svg" role="img" aria-label="Debt to GDP fell from 59 percent in 2017 to 49 percent in 2025.">
+              <path class="versus__line versus__line--blue" d="M30 50 L230 88" pathLength="1" />
+              <circle cx="30" cy="50" r="6" class="versus__dot--blue" />
+              <circle cx="230" cy="88" r="6" class="versus__dot--blue" />
+              <text x="22" y="32" class="versus__num" text-anchor="start">59%</text>
+              <text x="238" y="122" class="versus__num" text-anchor="end">49%</text>
+              <text x="30" y="162" class="chart-axis mono" text-anchor="start">2017</text>
+              <text x="230" y="162" class="chart-axis mono" text-anchor="end">2025</text>
+            </svg>
+            <figcaption><b>Debt-to-GDP fell.</b> <span class="mono caption">PanARMENIAN, 2026</span></figcaption>
+          </figure>
+          <p class="versus__vs serif" aria-hidden="true">but</p>
+          <figure class="versus__card versus__card--red">
+            <p class="mono versus__kicker">What we actually owe</p>
+            <svg viewBox="0 0 260 170" class="versus__svg" role="img" aria-label="Debt in dollars rose from 6.5 billion in 2018 to 14.6 billion in mid-2026.">
+              <path class="versus__line versus__line--red" d="M30 112 L230 44" pathLength="1" />
+              <circle cx="30" cy="112" r="6" class="versus__dot--red" />
+              <circle cx="230" cy="44" r="6" class="versus__dot--red" />
+              <text x="22" y="144" class="versus__num" text-anchor="start">$6.5B</text>
+              <text x="238" y="26" class="versus__num" text-anchor="end">$14.6B</text>
+              <text x="30" y="162" class="chart-axis mono" text-anchor="start">2018</text>
+              <text x="230" y="162" class="chart-axis mono" text-anchor="end">Mid-2026</text>
+            </svg>
+            <figcaption><b>Dollar debt more than doubled.</b> <span class="mono caption">Zargarian, 2026</span></figcaption>
+          </figure>
+        </div>
+
+        <p class="statement" data-reveal>
+          The ratio fell because GDP grew. But
+          <mark class="rh" data-rh="Personification">a ratio cannot pay back</mark>
+          a <span class="pill">bondholder.</span>
+          <svg class="ico"><use href="#i-ratio" /></svg>
+        </p>
+
+        <p class="statement statement--sm" data-reveal>
+          A government that
+          <mark class="rh" data-rh="Parallelism">borrows the most when it earns the most</mark>
+          is robbing the <span class="serif">next generation.</span>
+        </p>
+        <div class="devices devices--row" data-devices="ratio"></div>
+      </section>
+
+      <div class="marquee" aria-hidden="true">
+        <div class="marquee__track">
+          <span>Either Armenia will manage its debt — or its debt will manage Armenia — </span>
+          <span>Either Armenia will manage its debt — or its debt will manage Armenia — </span>
+        </div>
+      </div>
+
+      <!-- 08 · CLOSE ------------------------------------------------------- -->
+      <section class="sec close" id="close" data-section aria-labelledby="t-close">
+        <div class="sec__head" data-sec-head></div>
+        <h2 class="visually-hidden" id="t-close">The call to action</h2>
+
+        <div class="duo" data-reveal>
+          <p>A lot of responsibility is thrown on <mark class="rh" data-rh="Parallelism"><span class="pill">the government.</span></mark></p>
+          <p>But a lot of responsibility is also thrown on <span class="pill pill--red">the people.</span></p>
+        </div>
+
+        <ol class="anaphora" aria-label="Three appeals">
+          <li data-reveal style="--d: 1">
+            <mark class="rh" data-rh="Anaphora"><b>Let us not</b></mark> throw on our children a burden they never signed for.
+          </li>
+          <li data-reveal style="--d: 2">
+            <b>Let us not</b> hand them a budget with interest payments greater than all other payments.
+          </li>
+          <li data-reveal style="--d: 3">
+            <b>Let us</b> hand them a country with
+            <mark class="rh" data-rh="Antithesis"><span class="pill pill--red">less debt</span> and <span class="pill pill--leaf">more property.</span></mark>
+            <svg class="ico"><use href="#i-sprout" /></svg>
+          </li>
+        </ol>
+
+        <figure class="chiasm" data-chiasm aria-labelledby="chiasm-text">
+          <p class="mono chiasm__tag"><mark class="rh" data-rh="Antimetabole">A · B — B · A</mark></p>
+          <blockquote class="chiasm__quote" id="chiasm-text">
+            <span class="chiasm__line">
+              Either <span class="chiasm__w chiasm__w--a" data-w="a1">Armenia</span> will manage
+              <span class="chiasm__w chiasm__w--b" data-w="b1">its debt,</span>
+            </span>
+            <span class="chiasm__line">
+              <span class="chiasm__f">or</span> <span class="chiasm__w chiasm__w--b" data-w="b2">its debt</span>
+              <span class="chiasm__f">will manage</span>
+              <span class="chiasm__w chiasm__w--a" data-w="a2">Armenia.</span>
+            </span>
+          </blockquote>
+          <button class="hud__btn mono chiasm__replay" type="button" data-chiasm-replay>↻ Replay the swap</button>
+        </figure>
+        <div class="devices devices--row" data-devices="close"></div>
+      </section>
+
+      <!-- APPENDIX A · LOGIC ----------------------------------------------- -->
+      <section class="sec appendix" id="logic" data-section aria-labelledby="t-logic">
+        <div class="sec__head" data-sec-head></div>
+        <h2 class="display display--md" id="t-logic" data-reveal>
+          Logic <svg class="ico"><use href="#i-spark" /></svg> &amp; Rhetoric map
+        </h2>
+        <p class="lede mono" data-reveal>For the instructor: how the argument is built and which devices carry it.</p>
+
+        <div class="argmap" data-reveal>
+          <div class="argmap__claim">
+            <span class="mono">Claim</span>
+            <p>Armenia should cut its international debt by <b>50%</b> within ten years (by <b>2036</b>).</p>
+          </div>
+          <ol class="argmap__premises">
+            <li><span class="mono">P1 · Cost</span>Debt service (423.1 bn AMD) ≈ the entire education, science, culture, sport &amp; youth budget (422.9 bn AMD).</li>
+            <li><span class="mono">P2 · Price</span>The borrowing rate rose from 3.9% (2021) to 7.1% (2025).</li>
+            <li><span class="mono">P3 · Risk</span>Foreign-currency debt grows whenever the dram weakens; the Ministry itself wants ≥40% in drams.</li>
+            <li><span class="mono">P4 · Security</span>Lower debt → better credit → cheaper borrowing when a crisis (1988, 2020) strikes.</li>
+            <li><span class="mono">P5 · Feasibility</span>$350M a year ≈ 3.5% of $10B revenue; revenues are growing; the Minister already targets &lt;45% of GDP.</li>
+          </ol>
+          <div class="argmap__counter">
+            <div><span class="mono">Objection</span><p>Debt-to-GDP already fell from 59% to 49%.</p></div>
+            <div><span class="mono">Rebuttal</span><p>The ratio fell because GDP grew; dollar debt more than doubled. A ratio cannot repay a bondholder.</p></div>
+          </div>
+          <div class="argmap__notes">
+            <p><span class="mono">Structure</span>Convergent argument: five independent premises each give support to the claim, so the case does not collapse if one is doubted. The objection is handled by procatalepsis (raised, then refuted).</p>
+            <p><span class="mono">Form</span>Practical reasoning: goal (fiscal freedom &amp; security) + means (halve foreign debt) + feasibility (P5) → action.</p>
+            <p><span class="mono">Note</span>The closing “either … or” is used as antimetabole for emphasis, not as a premise; read literally it would be a false dilemma, so the logical case rests on P1–P5.</p>
+          </div>
+        </div>
+
+        <div class="appeals" data-reveal>
+          <h3 class="mono appeals__title">Balance of appeals</h3>
+          <div class="appeals__bars" data-appeals></div>
+        </div>
+
+        <div class="device-index" data-reveal>
+          <div class="device-index__head">
+            <h3 class="mono">Device index</h3>
+            <div class="chips" role="group" aria-label="Filter devices by appeal" data-device-filter>
+              <button class="chip mono" type="button" data-filter="all" aria-pressed="true">All</button>
+              <button class="chip mono" type="button" data-filter="logos" aria-pressed="false">Logos</button>
+              <button class="chip mono" type="button" data-filter="pathos" aria-pressed="false">Pathos</button>
+              <button class="chip mono" type="button" data-filter="ethos" aria-pressed="false">Ethos</button>
+              <button class="chip mono" type="button" data-filter="kairos" aria-pressed="false">Kairos</button>
+            </div>
+          </div>
+          <ol class="device-index__list" data-device-index></ol>
+        </div>
+      </section>
+
+      <!-- APPENDIX B · SOURCES --------------------------------------------- -->
+      <section class="sec appendix" id="sources" data-section aria-labelledby="t-sources">
+        <div class="sec__head" data-sec-head></div>
+        <h2 class="display display--md" id="t-sources" data-reveal>References</h2>
+        <ol class="refs" data-references></ol>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p class="footer__mark">Half <span class="serif">the Debt,</span> Twice <span class="serif">the Freedom.</span></p>
+      <div class="footer__row mono">
+        <p>Arsen Sogomonyan · CHSS112 Logic &amp; Rhetoric<br />American University of Armenia · 2026</p>
+        <a class="footer__top" href="#thesis" data-nav-link>↑<br />Top</a>
+        <p class="footer__right">Data as cited in the speech.<br />Figures rounded for display.</p>
+      </div>
+    </footer>
+
+    <aside class="notes" data-notes hidden aria-labelledby="notes-title">
+      <div class="notes__bar mono">
+        <span id="notes-title">Speaker notes · <span data-notes-section></span></span>
+        <button type="button" class="notes__close" data-notes-close aria-label="Close speaker notes">×</button>
+      </div>
+      <p class="notes__text" data-notes-text></p>
+    </aside>
+
+    <aside class="keys win" data-keys aria-label="Keyboard shortcuts" hidden>
+      <div class="win__bar mono">
+        <span>Presenter keys</span>
+        <button type="button" class="win__close" data-keys-close aria-label="Hide keyboard shortcuts">×</button>
+      </div>
+      <dl class="keys__list mono">
+        <div><dt>← →</dt><dd>Section</dd></div>
+        <div><dt>T</dt><dd>Timer</dd></div>
+        <div><dt>N</dt><dd>Notes</dd></div>
+        <div><dt>R</dt><dd>Rhetoric lens</dd></div>
+        <div><dt>F</dt><dd>Fullscreen</dd></div>
+        <div><dt>?</dt><dd>This card</dd></div>
+      </dl>
+    </aside>
+
+    <div class="pager" aria-label="Section navigation">
+      <button type="button" class="pager__btn mono pager__btn--help" data-keys-toggle aria-pressed="false" aria-label="Show keyboard shortcuts">?</button>
+      <button type="button" class="pager__btn" data-nav-prev aria-label="Previous section">↑</button>
+      <button type="button" class="pager__btn mono" data-notes-toggle aria-label="Toggle speaker notes">N</button>
+      <button type="button" class="pager__btn mono" data-lens-toggle aria-pressed="true" aria-label="Toggle rhetoric lens">R</button>
+      <button type="button" class="pager__btn" data-nav-next aria-label="Next section">↓</button>
+    </div>
+  </body>
+</html>

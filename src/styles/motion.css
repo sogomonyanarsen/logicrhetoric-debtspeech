@@ -1,0 +1,46 @@
+/* Scroll reveal. Only transform + opacity are animated so everything stays on the compositor. */
+.js [data-reveal] {
+  opacity: 0;
+  transform: translate3d(0, 28px, 0);
+  transition:
+    opacity 0.8s var(--ease),
+    transform 1s var(--ease);
+  transition-delay: calc(var(--d, 0) * 90ms);
+}
+
+.js [data-reveal].is-in {
+  opacity: 1;
+  transform: none;
+}
+
+.js .sec__rule {
+  --rule: 0;
+}
+
+.js .is-in .sec__rule,
+.js .sec__head.is-in .sec__rule {
+  --rule: 1;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    transition-delay: 0s !important;
+  }
+
+  .js [data-reveal] {
+    transform: none;
+  }
+
+  .marquee__track {
+    animation: none;
+  }
+}

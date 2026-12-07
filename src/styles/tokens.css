@@ -1,0 +1,63 @@
+/* Design tokens. Light is the default (projector-friendly); dark is opt-in via the “Flip the ledger” button. */
+:root {
+  color-scheme: light;
+
+  --bg: #f7f6f2;
+  --paper: #ffffff;
+  --ink: #111110;
+  --ink-2: #3b3a37;
+  --muted: #7d7c76;
+  --line: rgb(17 17 16 / 0.09);
+  --line-strong: rgb(17 17 16 / 0.85);
+  --hl: rgb(242 168 0 / 0.38);
+
+  /* Armenian tricolour, tuned for screens */
+  --c-red: #d90012;
+  --c-red-soft: #f07070;
+  --c-blue: #1c46c8;
+  --c-apricot: #f2a800;
+  --c-apricot-deep: #b97b00;
+  --c-leaf: #5ab65a;
+  --c-leaf-deep: #2e7a39;
+
+  --f-sans: 'Inter Tight Variable', 'Inter Tight', ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  --f-mono: 'Fragment Mono', ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace;
+  --f-serif: 'Instrument Serif', 'Iowan Old Style', Georgia, serif;
+
+  --gutter: clamp(16px, 2.2vw, 32px);
+  --hud-h: 72px;
+  --index-w: 0px;
+  --radius: 4px;
+
+  --ease: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+
+  --z-backdrop: -1;
+  --z-hud: 40;
+  --z-overlay: 60;
+  --z-intro: 100;
+}
+
+:root[data-theme='dark'] {
+  color-scheme: dark;
+
+  --bg: #0e0e0d;
+  --paper: #181816;
+  --ink: #f2f1ec;
+  --ink-2: #c9c8c2;
+  --muted: #8f8e87;
+  --line: rgb(242 241 236 / 0.08);
+  --line-strong: rgb(242 241 236 / 0.85);
+  --hl: rgb(242 168 0 / 0.3);
+
+  --c-red: #ff4040;
+  --c-red-soft: #ff8a8a;
+  --c-blue: #6f93ff;
+  --c-apricot-deep: #f2b733;
+}
+
+@media (min-width: 1100px) {
+  :root {
+    --index-w: 64px;
+  }
+}
